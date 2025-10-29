@@ -65,7 +65,11 @@ fun LauncherScreen(
 
         LazyVerticalGrid(
             columns = GridCells.Fixed(5),
-            modifier = Modifier.weight(1f)
+            modifier = Modifier.weight(1f),
+            contentPadding = PaddingValues(8.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.End),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+            reverseLayout = true
         ) {
             items(apps) { app ->
                 Column(
